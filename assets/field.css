@@ -1,0 +1,134 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  background: #faf8f1;
+  color: #193d34;
+  font:
+    1rem/1.55 "Helvetica Neue",
+    Arial,
+    sans-serif;
+  margin: auto;
+  width: min(90%, 1120px);
+}
+a {
+  color: inherit;
+  text-underline-offset: 0.25rem;
+}
+nav,
+#versions,
+.actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+nav.navbar,
+footer {
+  padding: 1.4rem 0;
+  border-bottom: 1px solid #b7bdb6;
+}
+[aria-current] {
+  font-weight: bold;
+  color: #963d1c;
+}
+h1,
+h2 {
+  font:
+    normal 2rem/1.1 Georgia,
+    serif;
+  letter-spacing: -0.04em;
+  margin: 0 0 0.6rem;
+}
+h1 {
+  font-size: clamp(4rem, 9vw, 7.5rem);
+  margin: 3rem 0 0;
+}
+.deck {
+  font:
+    italic 1.5rem Georgia,
+    serif;
+  margin: 0.5rem 0 2rem;
+}
+.annotation {
+  max-width: 65ch;
+}
+#saved {
+  font-size: 0.9rem;
+  margin-block: 1rem;
+  color: #784124;
+}
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 1.5rem;
+  margin: 2rem 0;
+}
+.card {
+  border: none;
+  background: transparent;
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+.card-body {
+  padding: 1.2rem 0 0;
+  flex: 1;
+}
+img.card-img-top {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0;
+}
+.actions {
+  justify-content: flex-start;
+  margin-top: 1rem;
+}
+button.btn {
+  border: 1px solid #183e35;
+  background: transparent;
+  color: #183e35;
+  cursor: pointer;
+  font: inherit;
+  padding: 0.55rem 1rem;
+  border-radius: 3px;
+}
+button.btn-dark,
+button[aria-pressed="true"],
+button.btn:hover {
+  background: #183e35;
+  color: white;
+}
+section,
+footer {
+  border-top: 1px solid #b7bdb6;
+  margin-top: 4rem;
+  padding-block: 2rem;
+}
+form {
+  max-width: 38rem;
+}
+#draft {
+  display: inline-block;
+  margin: 0.8rem;
+}
+@media (max-width: 767px) {
+  #versions a {
+    display: inline-block;
+    padding: 0.5rem;
+  }
+}
+@media (max-width: 767px) {
+  #versions.collapse:not(.show) {
+    display: none;
+  }
+  #versions.collapse.show {
+    display: grid;
+    gap: 0;
+  }
+}
+#draft[hidden] {
+  display: none;
+}

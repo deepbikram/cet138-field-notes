@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Deep Bikram Thapa Chhetri | Web development portfolio</title>
+    <meta
+      name="description"
+      content="Deep Bikram Thapa Chhetri, Computer Systems Engineering student in Butwal, Nepal. Explore Field Notes and my web development projects.">
+    <meta name="color-scheme" content="dark light">
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23ffb26b'/%3E%3Cpath d='M30 62l14-24M56 38l14 24M34 44h32' stroke='%23201207' stroke-width='9' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+    <script>
+      /* Runs before paint so the stored theme is applied without a flash. */
+      try {
+        var saved = localStorage.getItem("theme");
+        if (saved) document.documentElement.dataset.theme = saved;
+      } catch (e) {}
+    </script>
+    <link rel="stylesheet" href="assets/styles.css">
+    <script src="assets/home.js" defer></script>
+    <script src="assets/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-head">
+      <div class="wrap">
+        <a class="brand" href="index.html">
+          <svg viewBox="0 0 44 30" width="38" aria-hidden="true">
+            <circle cx="32" cy="7" r="6" fill="#d4552d" />
+            <path
+              fill="currentColor"
+              d="M0 28 17 2l10 16 5-6 12 16H30L17 9 6 28zm11 0 6-11 7 11z"
+            />
+          </svg>
+          Deep Bikram
+        </a>
+        <button
+          class="icon-btn menu-toggle"
+          type="button"
+          data-nav-toggle
+          aria-expanded="false"
+          aria-controls="nav-menu"
+          aria-label="Menu"
+        >
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            aria-hidden="true"
+          >
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+        <nav class="topnav" id="nav-menu" aria-label="Sections">
+          <a href="index.html" aria-current="page">Home</a>
+          <a href="html.html">HTML</a>
+          <a href="css.html">CSS</a>
+          <a href="bootstrap.html">Bootstrap</a>
+          <a href="javascript.html">JavaScript</a>
+          <a href="report.html">Full stack</a>
+          <div class="topnav-actions">
+            <button
+              class="icon-btn"
+              type="button"
+              data-theme-toggle
+              aria-pressed="false"
+              aria-label="Switch to light theme"
+            ></button>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="intro wrap" aria-labelledby="my-name">
+        <div>
+          <p class="place">Butwal, Nepal</p>
+          <h1 id="my-name">Hi, I’m Deep.</h1>
+          <p class="full-name">Deep Bikram Thapa Chhetri</p>
+          <p class="bio">
+            I’m studying Computer Systems Engineering at ISMT College Butwal. This semester I built
+            a small gallery of Nepal’s hills and used it to see how much I could do with plain HTML,
+            CSS and JavaScript.
+          </p>
+          <div class="intro-links">
+            <a href="#projects">See my work ↓</a>
+            <a href="#guide">Explore the five topics ↓</a>
+            <a href="#about">About me</a>
+            <a href="https://github.com/deepbikram">GitHub ↗</a>
+          </div>
+        </div>
+        <img
+          class="portrait"
+          src="assets/deep.webp"
+          width="800"
+          height="1025"
+          alt="Deep Bikram Thapa Chhetri">
+      </section>
+      <section class="wrap" id="guide">
+<h2>Five topics, five examples</h2>
+<div class="topic-row"><a href="report.html">Full stack</a><span>Compare a local task with a shared one.</span><a href="../01-Full-Stack-Development.pdf" aria-label="Full stack report">PDF ↗</a></div>
+<div class="topic-row"><a href="html.html#form-title">HTML</a><span>Try the form with an empty email field.</span><a href="../02-HTML.pdf" aria-label="HTML report">PDF ↗</a></div>
+<div class="topic-row"><a href="css.html">CSS</a><span>Change the padding inside a box.</span><a href="../03-CSS.pdf" aria-label="CSS report">PDF ↗</a></div>
+<div class="topic-row"><a href="bootstrap.html">Bootstrap</a><span>Resize the gallery and open a dialog.</span><a href="../04-Bootstrap-Framework.pdf" aria-label="Bootstrap report">PDF ↗</a></div>
+<div class="topic-row"><a href="javascript.html">JavaScript</a><span>Add a task and tick it off.</span><a href="../05-JavaScript.pdf" aria-label="JavaScript report">PDF ↗</a></div>
+</section>
+      <section id="projects" aria-labelledby="field-title">
+        <div class="wrap">
+          <div class="feature">
+            <figure>
+              <a href="fieldnotes.html" aria-label="Open the Field Notes gallery">
+                <img
+                  id="landscape"
+                  src="assets/ridge0.svg"
+                  width="600"
+                  height="440"
+                  alt="A vermilion sun beside a snow ridge and dark green pines">
+              </a>
+              <figcaption>
+                <span id="sketch-name" aria-live="polite">01 / 03 · Last light</span>
+                <span class="switches">
+                  <button type="button" aria-label="Previous sketch" id="previous">←</button>
+                  <button type="button" aria-label="Next sketch" id="next">→</button>
+                </span>
+              </figcaption>
+            </figure>
+            <div>
+              <p class="place">Featured project</p>
+              <h2 id="field-title">Field Notes</h2>
+              <p>
+                I kept the same three illustrations through four versions of this sketchbook. Start
+                with the
+                <a href="structure.html">plain HTML version</a>
+                , then follow the numbered links to see where the layout, saved favourites and image
+                viewer came in.
+              </p>
+              <p>
+                In version three, save Blue hour and watch the count change. In version four, open the picture in a larger view.</p>
+              <a class="feature-link" href="fieldnotes.html">Open Field Notes ↗</a>
+            </div>
+          </div>
+          </div>
+      </section>
+      <section id="about">
+        <div class="wrap split">
+          <div>
+            <h2>About me</h2>
+            <p>
+              I’m a student on the University of Sunderland programme at ISMT College Butwal. I’m
+              working towards a junior full stack role. The part I want to tackle next is getting my
+              task list to work across two devices.
+            </p>
+            <p>
+              If I add “Finish the gallery” on my laptop, I’d like to tick it off on my phone.
+              My browser can remember it on this laptop.
+              My phone still has an empty list. That’s the problem I used for my
+              <a href="report.html#journey">full stack report</a>.
+            </p>
+          </div>
+          <div>
+            <h2>Get in touch</h2>
+            <p>
+              You can find me on
+              <a href="https://github.com/deepbikram">GitHub as @deepbikram</a>.</p>
+            <p id="sections-title">
+              My CET138 coursework covers
+              <a href="report.html">full stack development</a>
+              ,
+              <a href="html.html">HTML</a>
+              ,
+              <a href="css.html">CSS</a>
+              ,
+              <a href="bootstrap.html">Bootstrap</a>
+              and
+              <a href="javascript.html">JavaScript</a>
+              .
+            </p>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="site-foot">
+      <div class="wrap">
+        <p>
+          Built by
+          <strong>Deep Bikram Thapa Chhetri</strong>
+          · CET138 Full Stack Development ePortfolio
+        </p>
+        <div class="foot-links">
+          <a href="fieldnotes.html">Field Notes</a>
+
+          <a href="https://github.com/deepbikram">GitHub</a>
+          <a href="report.html">Full stack</a>
+          <a href="html.html">HTML</a>
+          <a href="css.html">CSS</a>
+          <a href="bootstrap.html">Bootstrap</a>
+          <a href="javascript.html">JavaScript</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

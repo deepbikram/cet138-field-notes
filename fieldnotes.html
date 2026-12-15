@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Field Notes | Bootstrap · Deep Bikram</title>
+    <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+    <script defer src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="assets/field.css">
+    <script src="assets/field.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <nav aria-label="Field Notes versions" class="navbar navbar-expand-md">
+        <a href="index.html#projects">← Portfolio</a>
+        <button
+          type="button"
+          class="navbar-toggler"
+          data-bs-toggle="collapse"
+          data-bs-target="#versions"
+          aria-controls="versions"
+          aria-expanded="false"
+          aria-label="Versions"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div id="versions" class="collapse navbar-collapse justify-content-end">
+          <a href="structure.html">1. HTML</a>
+          <a href="layout.html">2. CSS</a>
+          <a href="interaction.html">3. JavaScript</a>
+          <a href="fieldnotes.html" aria-current="page">4. Bootstrap</a>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <h1>Field Notes</h1>
+      <p class="deck">Three studies of the hills of Nepal.</p>
+      <p class="annotation">
+        The Bootstrap version uses a responsive row, a collapsible menu and a modal. Use the
+        numbered links to compare all four versions.
+      </p>
+      <p id="saved" role="status"></p>
+      <div class="row g-4">
+        <div class="col-12 col-md-6 col-lg-4">
+          <article class="card h-100">
+            <img
+              class="card-img-top"
+              src="assets/ridge0.svg"
+              width="300"
+              height="220"
+              alt="A vermilion sun beside a snow ridge and dark green pines">
+            <div class="card-body">
+              <h2>Last light</h2>
+              <p>
+                The sun sits just off the summit. Thin strokes leave the brightest face of the ridge
+                almost the colour of the paper.
+              </p>
+            </div>
+            <div class="actions">
+              <button type="button" class="btn btn-outline-dark" data-save="0" aria-pressed="false">
+                Save
+              </button>
+              <button
+                class="btn btn-dark"
+                data-bs-toggle="modal"
+                data-bs-target="#detail"
+                type="button"
+              >
+                Enlarge
+                <span class="visually-hidden">Last light</span>
+              </button>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+          <article class="card h-100">
+            <img
+              class="card-img-top"
+              src="assets/ridge1.svg"
+              width="300"
+              height="220"
+              alt="A pale gold sky above a blue mountain and layers of firs">
+            <div class="card-body">
+              <h2>Blue hour</h2>
+              <p>
+                Each line of trees takes a deeper blue. The last ridge almost disappears into the
+                sky.
+              </p>
+            </div>
+            <div class="actions">
+              <button type="button" class="btn btn-outline-dark" data-save="1" aria-pressed="false">
+                Save
+              </button>
+              <button
+                class="btn btn-dark"
+                data-bs-toggle="modal"
+                data-bs-target="#detail"
+                type="button"
+              >
+                Enlarge
+                <span class="visually-hidden">Blue hour</span>
+              </button>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+          <article class="card h-100">
+            <img
+              class="card-img-top"
+              src="assets/ridge2.svg"
+              width="300"
+              height="220"
+              alt="A red sun above a warm brown valley">
+            <div class="card-body">
+              <h2>Clay hills</h2>
+              <p>
+                The foreground uses the darkest brown. The opening between the trees draws the eye
+                back up the valley.
+              </p>
+            </div>
+            <div class="actions">
+              <button type="button" class="btn btn-outline-dark" data-save="2" aria-pressed="false">
+                Save
+              </button>
+              <button
+                class="btn btn-dark"
+                data-bs-toggle="modal"
+                data-bs-target="#detail"
+                type="button"
+              >
+                Enlarge
+                <span class="visually-hidden">Clay hills</span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+      <div class="modal fade" id="detail" tabindex="-1" aria-labelledby="sketch-title">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h2 id="sketch-title">Sketch</h2>
+              <button
+                type="button"
+                data-bs-dismiss="modal"
+                class="btn-close"
+                aria-label="Close"
+              ></button>
+            </div>
+            <div class="modal-body"></div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer>
+      Deep Bikram Thapa Chhetri ·
+      <a href="https://github.com/deepbikram">GitHub</a>
+      ·
+      <a href="report.html">How would a shared gallery work?</a>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HTML — Structure and Meaning | Full Stack Portfolio</title>
+    <meta
+      name="description"
+      content="A working HTML demonstration: document structure, semantic landmarks, accessible tables and a form that validates with no JavaScript.">
+    <meta name="color-scheme" content="dark light">
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23ffb26b'/%3E%3Cpath d='M30 62l14-24M56 38l14 24M34 44h32' stroke='%23201207' stroke-width='9' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+    <script>
+      try {
+        var saved = localStorage.getItem("theme");
+        if (saved) document.documentElement.dataset.theme = saved;
+      } catch (e) {}
+    </script>
+    <link rel="stylesheet" href="assets/styles.css">
+    <link rel="stylesheet" href="assets/topics.css">
+    <script src="assets/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-head">
+      <div class="wrap">
+        <a class="brand" href="index.html">
+          <svg viewBox="0 0 44 30" width="38" aria-hidden="true">
+            <circle cx="32" cy="7" r="6" fill="#d4552d" />
+            <path
+              fill="currentColor"
+              d="M0 28 17 2l10 16 5-6 12 16H30L17 9 6 28zm11 0 6-11 7 11z"
+            />
+          </svg>
+          Deep Bikram
+        </a>
+        <button
+          class="icon-btn menu-toggle"
+          type="button"
+          data-nav-toggle
+          aria-expanded="false"
+          aria-controls="nav-menu"
+          aria-label="Menu"
+        >
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            aria-hidden="true"
+          >
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+        <nav class="topnav" id="nav-menu" aria-label="Sections">
+          <a href="index.html#guide">Topics</a>
+          <a href="html.html" aria-current="page">HTML</a>
+          <a href="css.html">CSS</a>
+          <a href="bootstrap.html">Bootstrap</a>
+          <a href="javascript.html">JavaScript</a>
+          <a href="report.html">Full stack</a>
+          <div class="topnav-actions">
+            <button
+              class="icon-btn"
+              type="button"
+              data-theme-toggle
+              aria-pressed="false"
+              aria-label="Switch to light theme"
+            ></button>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1" class="topic html-notes">
+      <section class="opening">
+        <div class="wrap">
+          <div class="split">
+            <div>
+              <h1>HTML</h1>
+              <p>
+                I called this drawing
+                <em>Blue hour</em>. That’s a decent title, but it’s a poor description of a picture. If the image
+                fails to load, what would you know about the hills?
+              </p>
+              <p>
+                I gave the heading, the image and the paragraph different jobs. You can hide the
+                picture here to read what’s left.
+              </p>
+              <label class="switch-picture">
+                <input type="checkbox" id="hide-sketch">
+                Read without the image
+              </label>
+              <p><a href="structure.html">See all three sketches in plain HTML</a></p>
+            </div>
+            <article class="study">
+              <img
+                src="assets/ridge1.svg"
+                alt="A pale gold sky above a blue mountain and layers of firs">
+              <p class="alt-copy">A pale gold sky above a blue mountain and layers of firs</p>
+              <h2>Blue hour</h2>
+              <p>
+                Each line of trees takes a deeper blue. The last ridge almost disappears into the
+                sky.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="skeleton-title">
+        <div class="wrap">
+          <h2 id="skeleton-title">What the browser builds from my file</h2>
+          <p class="lead mt-24">
+            In
+            <code>&lt;p&gt;Last light&lt;/p&gt;</code>, the tags mark the beginning and end of a paragraph. An attribute such as
+            <code>lang="en"</code>
+            supplies extra information. As the browser reads the file, it builds a tree of objects
+            called the Document Object Model (DOM). View Source shows the original markup. Inspect
+            Element shows the current tree, including changes made by scripts.
+          </p>
+
+          <div class="split mt-40">
+            <div class="demo">
+              <div class="demo-head"><span class="demo-title">anatomy of a document</span></div>
+              <div class="demo-body">
+                <div class="docmap">
+                  <div class="docmap-part">
+                    <span class="docmap-key">&lt;!DOCTYPE html&gt;</span>
+                    <p>Tells the browser to use standards mode rather than quirks mode.</p>
+                  </div>
+                  <div class="docmap-part">
+                    <span class="docmap-key">&lt;html lang="en"&gt;</span>
+                    <p>
+                      The root element.
+                      <code>lang</code>
+                      lets screen readers choose the right voice.
+                    </p>
+                  </div>
+                  <div class="docmap-part docmap-child">
+                    <span class="docmap-key">&lt;head&gt;</span>
+                    <p>Character set, viewport, title, description, icons, stylesheets, scripts.</p>
+                  </div>
+                  <div class="docmap-part docmap-child">
+                    <span class="docmap-key">&lt;body&gt;</span>
+                    <p>Everything rendered: landmarks, headings, text, media, forms.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="code">
+              <div class="code-bar">
+                <span>A minimal document</span>
+                <button class="copy-btn" type="button">Copy</button>
+              </div>
+              <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;meta name="viewport"
+        content="width=device-width, initial-scale=1"&gt;
+
+  &lt;title&gt;Blue hour | Field Notes&lt;/title&gt;
+  &lt;meta name="description"
+        content="Three studies of the hills of Nepal."&gt;
+
+  &lt;link rel="stylesheet" href="assets/styles.css"&gt;
+  &lt;script src="assets/main.js" defer&gt;&lt;/script&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  ...
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+            </div>
+          </div>
+
+          <div class="callout mt-40">
+            <p>
+              <strong>Inside the head.</strong>
+              The title appears in the browser tab. The UTF-8 declaration belongs within the first
+              1,024 bytes so the browser can identify the text encoding early. The viewport setting
+              makes the layout follow the device width. The
+              <code>defer</code>
+              attribute lets the external script download while the browser parses the page and run
+              once the elements it needs exist.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="landmarks-title">
+        <div class="wrap">
+          <h2 id="landmarks-title">Headings and landmarks</h2>
+          <p class="lead mt-24">
+            A visitor using a screen reader can jump to the main content or browse the headings. On
+            this page, the top heading names the topic and each example has a second-level heading.
+            The skip link bypasses the repeated navigation. Try pressing Tab when you first load the
+            page.
+          </p>
+
+          <div class="split mt-40">
+            <div class="demo">
+              <div class="demo-head"><span class="demo-title">rendered landmarks</span></div>
+              <div class="demo-body">
+                <div class="lm-page">
+                  <div class="lm lm-head">&lt;header&gt; — site name, logo</div>
+                  <div class="lm lm-nav">&lt;nav&gt; — main navigation</div>
+                  <div class="lm lm-main">
+                    <span class="lm-tag">&lt;main&gt;</span>
+                    <div class="lm lm-article">&lt;article&gt; — self-contained content</div>
+                    <div class="lm lm-aside">&lt;aside&gt; — related links</div>
+                  </div>
+                  <div class="lm lm-foot">&lt;footer&gt; — copyright, contact</div>
+                </div>
+              </div>
+              <p class="demo-note">
+                The boxes illustrate a layout using labelled divs. Inspect the surrounding page to
+                find the actual
+                <code>&lt;nav&gt;</code>
+                and
+                <code>&lt;main&gt;</code>
+                elements. This keeps the diagram from introducing a second main landmark.
+              </p>
+            </div>
+
+            <div class="code">
+              <div class="code-bar">
+                <span>semantic outline</span>
+                <button class="copy-btn" type="button">Copy</button>
+              </div>
+              <pre><code>&lt;header&gt;
+  &lt;a href="/"&gt;Site name&lt;/a&gt;
+  &lt;nav aria-label="Main"&gt;
+    &lt;a href="/work"&gt;Work&lt;/a&gt;
+    &lt;a href="/about"&gt;About&lt;/a&gt;
+  &lt;/nav&gt;
+&lt;/header&gt;
+
+&lt;main&gt;
+  &lt;h1&gt;Page heading&lt;/h1&gt;
+
+  &lt;article&gt;
+    &lt;h2&gt;A complete piece of content&lt;/h2&gt;
+    &lt;p&gt;...&lt;/p&gt;
+  &lt;/article&gt;
+
+  &lt;aside aria-label="Related"&gt;
+    &lt;h2&gt;Read next&lt;/h2&gt;
+  &lt;/aside&gt;
+&lt;/main&gt;
+
+&lt;footer&gt;
+  &lt;p&gt;&amp;copy; 2026&lt;/p&gt;
+&lt;/footer&gt;</code></pre>
+            </div>
+          </div>
+
+          <div class="cols cols-3 mt-40">
+            <div class="panel">
+              <h3>Accessibility</h3>
+              <p>
+                Landmarks become a navigation menu in a screen reader. Headings become a table of
+                contents.
+              </p>
+            </div>
+            <div class="panel">
+              <h3>Heading levels</h3>
+              <p>
+                A heading identifies the topic of the section that follows it. A large font on a div
+                supplies no heading level.
+              </p>
+            </div>
+            <div class="panel">
+              <h3>Maintenance</h3>
+              <p>
+                When the navigation moves on a narrow screen, its links still belong to the same nav
+                element.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="wrap">
+          <h2>What belongs together in the gallery?</h2>
+          <p class="mt-24">
+            Each sketch has its own
+            <code>article</code>. If I move Blue hour above Last light, its heading, image and description travel
+            together. The checkbox at the top of this page shows a copy of the alt text. In the
+            <a href="structure.html">original gallery</a>
+            the browser reads that text from the image itself.
+          </p>
+          <p class="mt-24">
+            The links below open separate files. A link such as
+            <a href="#form-title">the form example</a>
+            uses a fragment instead. It takes you to the heading with the matching ID on this page.
+          </p>
+          <div class="code mt-24">
+            <div class="code-bar">Portfolio navigation and gallery image</div>
+            <pre><code>&lt;nav class="topnav" id="nav-menu" aria-label="Sections"&gt;
+  &lt;a href="html.html" aria-current="page"&gt;HTML&lt;/a&gt;
+  &lt;a href="css.html"&gt;CSS&lt;/a&gt;
+&lt;/nav&gt;
+&lt;img src="assets/ridge0.svg" width="300" height="220"
+     alt="A vermilion sun beside a snow ridge and dark green pines"&gt;</code></pre>
+          </div>
+          <p class="mt-24">
+            The description conveys the subject and colours of the illustration. A purely decorative
+            image can use an empty alt attribute. A list of materials can use ul because the order
+            is unimportant. The steps for drawing the landscape would use ol because their sequence
+            matters.
+          </p>
+        </div>
+      </section>
+      <section aria-labelledby="table-title">
+        <div class="wrap">
+          <h2 id="table-title">Which heading goes with this cell?</h2>
+          <p class="lead mt-24">
+            Find “404 Not Found” below. Its column tells you it is an example, and its row places it
+            in the 4xx family of client errors. The caption names the whole dataset. Header cells
+            use
+            <code>scope="col"</code>
+            and
+            <code>scope="row"</code>
+            to make those relationships available to assistive technology.
+          </p>
+
+          <div class="split mt-40">
+            <div class="demo">
+              <div class="demo-head"><span class="demo-title">rendered table</span></div>
+              <div class="demo-body">
+                <section class="table-wrap" tabindex="0" aria-label="HTTP status codes by family">
+                  <table>
+                    <caption>HTTP status codes by family</caption>
+                    <thead>
+                      <tr>
+                        <th scope="col">Range</th>
+                        <th scope="col">Family</th>
+                        <th scope="col">Example</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <th scope="row">1xx</th>
+                        <td>Informational</td>
+                        <td>101 Switching Protocols</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">2xx</th>
+                        <td>Success</td>
+                        <td>200 OK</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">3xx</th>
+                        <td>Redirection</td>
+                        <td>301 Moved Permanently</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">4xx</th>
+                        <td>Client error</td>
+                        <td>404 Not Found</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">5xx</th>
+                        <td>Server error</td>
+                        <td>500 Internal Server Error</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </section>
+              </div>
+              <p class="demo-note">
+                On a narrow screen the table can scroll inside its wrapper. This keeps each status
+                code in the same row as its description while the rest of the page fits the screen.
+              </p>
+            </div>
+
+            <div class="code">
+              <div class="code-bar">
+                <span>Table headings</span>
+                <button class="copy-btn" type="button">Copy</button>
+              </div>
+              <pre><code>&lt;table&gt;
+  &lt;caption&gt;HTTP status codes&lt;/caption&gt;
+
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th scope="col"&gt;Range&lt;/th&gt;
+      &lt;th scope="col"&gt;Family&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;th scope="row"&gt;2xx&lt;/th&gt;
+      &lt;td&gt;Success&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;</code></pre>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="form-title">
+        <div class="wrap">
+          <h2 id="form-title">What the form can check on its own</h2>
+          <p class="lead mt-24">
+            Click the word Email rather than the box beside it. The cursor moves into the field
+            because the label’s
+            <code>for</code>
+            matches the input’s
+            <code>id</code>. I kept the label visible so you can still tell what the field is for after the
+            placeholder disappears. On submission the browser uses
+            <code>name</code>
+            as the key in the query string. Use sample details here because the URL can stay in your
+            browser history.
+          </p>
+          <p class="mt-24">
+            I set a three-character minimum to demonstrate the check. That would rule out real names
+            like Li, so I’d remove it on a public form. The postcode pattern checks the format,
+            though it cannot confirm that an address exists. The contact buttons share a name, so
+            choosing Phone clears Email. A fieldset groups the choices and its legend gives both
+            buttons the same question.
+          </p>
+
+          <div class="split mt-40">
+            <form class="demo" id="form-demo" action="#form-title" method="get">
+              <div class="demo-head">
+                <span class="demo-title">native validation</span>
+              </div>
+              <div class="demo-body">
+                <div class="form">
+                  <div class="field">
+                    <label for="demo-name">Full name</label>
+                    <input
+                      class="input"
+                      id="demo-name"
+                      name="name"
+                      type="text"
+                      required
+                      minlength="3"
+                      placeholder="Ada Lovelace"
+                      autocomplete="name">
+                    <span class="hint">Required, at least 3 characters.</span>
+                  </div>
+
+                  <div class="field">
+                    <label for="demo-email">Email</label>
+                    <input
+                      class="input"
+                      id="demo-email"
+                      name="email"
+                      type="email"
+                      required
+                      placeholder="ada@example.com"
+                      autocomplete="email">
+                    <span class="hint">Must match the email pattern.</span>
+                  </div>
+
+                  <div class="field">
+                    <label for="demo-postcode">Postcode</label>
+                    <input
+                      class="input"
+                      id="demo-postcode"
+                      name="postcode"
+                      type="text"
+                      required
+                      pattern="[A-Za-z]{1,2}[0-9][A-Za-z0-9]?\s?[0-9][A-Za-z]{2}"
+                      placeholder="SW1A 1AA"
+                      autocomplete="postal-code">
+                    <span class="hint">
+                      UK format, for example
+                      <code>SW1A 1AA</code>.
+                    </span>
+                  </div>
+
+                  <div class="field">
+                    <label for="demo-level">Experience</label>
+                    <select class="input" id="demo-level" name="level">
+                      <option value="none">No experience</option>
+                      <option value="junior">Junior</option>
+                      <option value="mid">Mid-level</option>
+                    </select>
+                  </div>
+
+                  <fieldset class="fieldset">
+                    <legend>Preferred contact</legend>
+                    <label class="choice">
+                      <input type="radio" name="contact" value="email" checked>
+                      Email
+                    </label>
+                    <label class="choice">
+                      <input type="radio" name="contact" value="phone">
+                      Phone
+                    </label>
+                  </fieldset>
+
+                  <div class="field">
+                    <label for="demo-notes">Notes</label>
+                    <textarea
+                      class="input"
+                      id="demo-notes"
+                      name="notes"
+                      rows="3"
+                      maxlength="240"
+                      placeholder="Anything else?"
+                    ></textarea>
+                  </div>
+
+                  <button class="button button-primary" type="submit">Submit the form</button>
+                </div>
+              </div>
+            </form>
+
+            <div class="code">
+              <div class="code-bar">
+                <span>constraint attributes</span>
+                <button class="copy-btn" type="button">Copy</button>
+              </div>
+              <pre><code>&lt;label for="email"&gt;Email&lt;/label&gt;
+&lt;input
+  id="email"
+  type="email"
+  name="email"
+  required
+  autocomplete="email"
+  placeholder="ada@example.com"
+&gt;
+
+/* CSS reflects the state it is already in */
+input:valid   { border-color: green; }
+input:invalid { border-color: red; }</code></pre>
+              <p class="demo-note">
+                Enter Ada and SW1A 1AA. Submit with the email blank, then try
+                <code>ada</code>. The first attempt fails
+                <code>required</code>
+                and the second fails the email syntax check. Try
+                <code>ada@example.com</code>
+                last. Use sample data because this GET form puts the values in the URL. A real
+                registration service would validate them again on the server.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="wrap next-prev">
+        <a href="index.html">
+          <span class="dir">Previous</span>
+          <span class="to">← Home</span>
+        </a>
+        <a href="css.html">
+          <span class="dir">Next</span>
+          <span class="to">CSS →</span>
+        </a>
+      </div>
+    <section class="wrap"><h2>What gives a control its name?</h2>
+<p>In the form above, click “Full name” to focus its field. The matching <code>for</code> and <code>id</code> also give the text box its accessible name. Compare these examples.</p>
+<pre class="label-example">&lt;span&gt;Town&lt;/span&gt; &lt;input id="town"&gt;
+&lt;label for="city"&gt;City&lt;/label&gt; &lt;input id="city"&gt;</pre>
+<p>The preferred contact buttons use implicit labels. Each label wraps its radio input, so clicking the text selects that option without a for attribute. The span only puts text nearby. The label creates a relationship that a screen reader can announce. Similarly, a native button handles keyboard activation while a styled div would need extra behaviour.</p></section>
+    </main>
+
+    <footer class="site-foot">
+      <div class="wrap">
+        <p>
+          Built by
+          <strong>Deep Bikram Thapa Chhetri</strong>
+          · CET138 Full Stack Development ePortfolio
+        </p>
+        <div class="foot-links">
+          <a href="fieldnotes.html">Field Notes</a>
+
+          <a href="https://github.com/deepbikram">GitHub</a>
+          <a href="index.html#guide">Topics</a>
+          <a href="css.html">CSS</a>
+          <a href="bootstrap.html">Bootstrap</a>
+          <a href="javascript.html">JavaScript</a>
+          <a href="report.html">Full stack</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

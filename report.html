@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Full stack development | Deep Bikram Thapa Chhetri</title>
+    <meta
+      name="description"
+      content="How a browser, a server and a database work together.">
+    <meta name="color-scheme" content="dark light">
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23ffb26b'/%3E%3Cpath d='M30 62l14-24M56 38l14 24M34 44h32' stroke='%23201207' stroke-width='9' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+    <script>
+      try {
+        var saved = localStorage.getItem("theme");
+        if (saved) document.documentElement.dataset.theme = saved;
+      } catch (e) {}
+    </script>
+    <link rel="stylesheet" href="assets/styles.css">
+    <link rel="stylesheet" href="assets/topics.css">
+    <script src="assets/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-head">
+      <div class="wrap">
+        <a class="brand" href="index.html">
+          <svg viewBox="0 0 44 30" width="38" aria-hidden="true">
+            <circle cx="32" cy="7" r="6" fill="#d4552d" />
+            <path
+              fill="currentColor"
+              d="M0 28 17 2l10 16 5-6 12 16H30L17 9 6 28zm11 0 6-11 7 11z"
+            />
+          </svg>
+          Deep Bikram
+        </a>
+        <button
+          class="icon-btn menu-toggle"
+          type="button"
+          data-nav-toggle
+          aria-expanded="false"
+          aria-controls="nav-menu"
+          aria-label="Menu"
+        >
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            aria-hidden="true"
+          >
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+        <nav class="topnav" id="nav-menu" aria-label="Sections">
+          <a href="index.html#guide">Topics</a>
+          <a href="html.html">HTML</a>
+          <a href="css.html">CSS</a>
+          <a href="bootstrap.html">Bootstrap</a>
+          <a href="javascript.html">JavaScript</a>
+          <a href="report.html" aria-current="page">Full stack</a>
+          <div class="topnav-actions">
+            <button
+              class="icon-btn"
+              type="button"
+              data-theme-toggle
+              aria-pressed="false"
+              aria-label="Switch to light theme"
+            ></button>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="topic report-notes">
+      <section class="opening">
+        <div class="wrap">
+          <h1>Full stack development</h1>
+          <p>I can save a task on my laptop. Why can’t I see it on my phone?</p>
+          <a class="feature-link" href="javascript.html#todo-title">Try the task list ↗</a>
+        </div>
+      </section>
+      <section id="journey">
+        <div class="wrap prose">
+          <h2>What happens when I tick a task?</h2>
+          <p>Add “Finish the gallery” and tick the box. JavaScript marks the task as complete. The browser draws a line through it and tries to store the list locally. Reload the same page to see whether the browser kept your changes.</p>
+          <p>The list lives in this browser. Local files can have different storage rules across browsers. If storage is blocked, changes last only for this visit.</p>
+          <h2>How would I share it?</h2>
+          <p>A shared version would have three parts. Open each step to follow one change.</p>
+          <details open><summary>1. Browser</summary><p>HTML provides the checkbox, CSS shows the completed state and JavaScript sends the task ID and its new status to a server.</p></details>
+          <details><summary>2. Server</summary><p>The server checks who is signed in and whether that person can edit this task. If the check fails, it rejects the change. The browser should explain why and restore the previous state.</p></details>
+          <details><summary>3. Database</summary><p>The database stores the change against the task ID. A task ID distinguishes two tasks with the same title. After the save succeeds, the server confirms it to the browser.</p></details>
+          <h2>Back on my phone</h2>
+          <p>When I sign in on my phone, the server can retrieve my tasks and return the updated list. The same idea could keep my <a href="interaction.html">favourite sketches</a> in sync. This portfolio demonstrates local saving. The shared version is a design example.</p>
+        </div>
+      </section>
+      <div class="wrap next-prev">
+        <a href="javascript.html">
+          <span class="dir">Previous</span>
+          <span class="to">← JavaScript</span>
+        </a>
+        <a href="index.html">
+          <span class="dir">Back to</span>
+          <span class="to">Home</span>
+        </a>
+      </div>
+    </main>
+
+    <footer class="site-foot">
+      <div class="wrap">
+        <p>
+          Built by
+          <strong>Deep Bikram Thapa Chhetri</strong>
+          · CET138 Full Stack Development ePortfolio
+        </p>
+        <div class="foot-links">
+          <a href="fieldnotes.html">Field Notes</a>
+
+          <a href="https://github.com/deepbikram">GitHub</a>
+          <a href="index.html#guide">Topics</a>
+          <a href="html.html">HTML</a>
+          <a href="css.html">CSS</a>
+          <a href="javascript.html">JavaScript</a>
+          <a href="bootstrap.html">Bootstrap</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
