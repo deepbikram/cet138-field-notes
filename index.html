@@ -16,190 +16,123 @@
         if (saved) document.documentElement.dataset.theme = saved;
       } catch (e) {}
     </script>
-    <link rel="stylesheet" href="assets/styles.css">
+    <link rel="stylesheet" href="assets/portfolio.css">
     <script src="assets/home.js" defer></script>
     <script src="assets/main.js" defer></script>
   </head>
-  <body>
-    <a class="skip-link" href="#main">Skip to content</a>
-
-    <header class="site-head">
-      <div class="wrap">
-        <a class="brand" href="index.html">
-          <svg viewBox="0 0 44 30" width="38" aria-hidden="true">
-            <circle cx="32" cy="7" r="6" fill="#d4552d" />
-            <path
-              fill="currentColor"
-              d="M0 28 17 2l10 16 5-6 12 16H30L17 9 6 28zm11 0 6-11 7 11z"
-            />
-          </svg>
-          Deep Bikram
-        </a>
-        <button
-          class="icon-btn menu-toggle"
-          type="button"
-          data-nav-toggle
-          aria-expanded="false"
-          aria-controls="nav-menu"
-          aria-label="Menu"
-        >
-          <svg
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-            aria-hidden="true"
-          >
-            <path d="M4 7h16M4 12h16M4 17h16" />
-          </svg>
-        </button>
-        <nav class="topnav" id="nav-menu" aria-label="Sections">
-          <a href="index.html" aria-current="page">Home</a>
-          <a href="html.html">HTML</a>
-          <a href="css.html">CSS</a>
-          <a href="bootstrap.html">Bootstrap</a>
-          <a href="javascript.html">JavaScript</a>
-          <a href="report.html">Full stack</a>
-          <div class="topnav-actions">
-            <button
-              class="icon-btn"
-              type="button"
-              data-theme-toggle
-              aria-pressed="false"
-              aria-label="Switch to light theme"
-            ></button>
-          </div>
-        </nav>
+  <body id="home">
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <a class="brand" href="#home">Deep Bikram</a>
+      <nav aria-label="Main">
+        <a href="#home">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="tools">
+        <a href="https://github.com/deepbikram">GitHub ↗</a>
+        <button type="button" data-theme-toggle aria-label="Switch theme"></button>
       </div>
     </header>
-
     <main id="main">
-      <section class="intro wrap" aria-labelledby="my-name">
+      <section class="intro">
         <div>
-          <p class="place">CET138 · ISMT College Butwal</p>
-          <h1 id="my-name">My web development portfolio</h1>
-          <p class="full-name"><a href="#about">Deep Bikram Thapa Chhetri</a><span>Butwal, Nepal</span></p>
-          <p class="bio">
-            I study Computer Systems Engineering at ISMT College Butwal. I started with three drawings of Nepal’s hills
-            and built a gallery in four stages, from a plain HTML page to a Bootstrap image viewer.
-          </p>
-          <div class="intro-links">
-            <a href="#guide">Try the demos</a>
-            <a href="#projects">Compare gallery versions</a>
+          <h1>Hey, I’m Deep.<br>I build websites.</h1>
+          <p>I study Computer Systems Engineering at ISMT College Butwal. These are my web projects for CET138.</p>
+          <div class="actions">
+            <a class="button primary" href="#projects">View projects</a>
+            <a class="button" href="#contact">Get in touch</a>
           </div>
         </div>
-        <div class="portrait">
-          <img
-            src="assets/deep.webp"
-            width="800"
-            height="1025"
-            alt="Deep Bikram Thapa Chhetri">
+        <figure>
+          <div class="portrait"><img src="assets/deep.webp" alt="Deep Bikram Thapa Chhetri" width="800" height="1025"></div>
+          <figcaption>Butwal, Nepal</figcaption>
+        </figure>
+      </section>
+      <section id="guide">
+        <h2>Tech stack</h2>
+        <div class="stack">
+        <a class="demo-link" href="html.html#form-demo" title="Submit the form with an empty email field"><b aria-hidden="true">5</b>HTML</a>
+        <a class="demo-link" href="css.html#box-padding" title="Move the padding slider and check the content width"><b aria-hidden="true">3</b>CSS</a>
+        <a class="demo-link" href="javascript.html#todo-form" title="Add a task, tick it and inspect the saved values"><b aria-hidden="true">JS</b>JavaScript</a>
+        <a class="demo-link" href="bootstrap.html#open-modal" title="Open the modal and press Escape"><b aria-hidden="true">B</b>Bootstrap</a>
+        <a class="demo-link" href="report.html#journey" title="Compare an accepted update with a rejected one"><b aria-hidden="true">↔</b>Full stack</a>
         </div>
       </section>
-      <section class="wrap" id="guide">
-          <h2>Coursework demos</h2>
-          <div class="topic-row">
-            <a class="demo-link" href="report.html#journey">Full stack<span>Compare an accepted update with a rejected one</span></a>
-          </div>
-          <div class="topic-row">
-            <a class="demo-link" href="html.html#form-demo">HTML<span>Submit the form with an empty email field</span></a>
-          </div>
-          <div class="topic-row">
-            <a class="demo-link" href="css.html#box-padding">CSS<span>Move the padding slider and check the content width</span></a>
-          </div>
-          <div class="topic-row">
-            <a class="demo-link" href="bootstrap.html#open-modal">Bootstrap<span>Open the modal and press Escape</span></a>
-          </div>
-          <div class="topic-row">
-            <a class="demo-link" href="javascript.html#todo-form">JavaScript<span>Add a task, tick it and inspect the saved values</span></a>
-          </div>
-      </section>
-      <section id="projects" aria-labelledby="field-title">
-        <div class="wrap">
-          <div class="feature">
-            <figure>
-              <a href="fieldnotes.html" aria-label="Open the Field Notes gallery">
-                <img
-                  id="landscape"
-                  src="assets/ridge0.svg"
-                  width="600"
-                  height="440"
-                  alt="A vermilion sun beside a snow ridge and dark green pines">
-              </a>
-              <figcaption>
+      <section id="projects">
+        <h2>Featured projects</h2>
+        <div class="columns">
+          <article>
+            <div class="preview gallery">
+              <img id="landscape" src="assets/ridge0.svg" alt="A vermilion sun beside a snow ridge and dark green pines">
+              <div class="controls">
+                <button id="previous" aria-label="Previous sketch">←</button>
                 <span id="sketch-name" aria-live="polite">01 / 03 · Last light</span>
-                <span class="switches">
-                  <button type="button" aria-label="Previous sketch" id="previous">←</button>
-                  <button type="button" aria-label="Next sketch" id="next">→</button>
-                </span>
-              </figcaption>
-            </figure>
-            <div>
-              <p class="place">My gallery project</p>
-              <h2 id="field-title">Field Notes</h2>
-              <p>Compare the same three sketches at each stage of the build.</p>
-              <nav class="versions" aria-label="Field Notes versions">
-                <a href="structure.html">1. HTML · Read the captions</a>
-                <a href="layout.html">2. CSS · Resize the grid</a>
-                <a href="interaction.html">3. JavaScript · Save a favourite</a>
-                <a href="fieldnotes.html">4. Bootstrap · Open the viewer</a>
-              </nav>
+                <button id="next" aria-label="Next sketch">→</button>
+              </div>
             </div>
-          </div>
-          </div>
-      </section>
-      <section id="about">
-        <div class="wrap split">
-          <div>
-            <h2>About me</h2>
-            <p>
-              I study on the University of Sunderland programme at ISMT College Butwal.
-              I’d like to work as a junior full stack developer. My next goal is to get my task list working across two devices.
-            </p>
-            <p>
-              If I add “Finish the gallery” on my laptop, I’d like to tick it off on my phone.
-              At the moment my phone shows an empty list. I explored why in my
-              <a href="report.html#journey">full stack report</a>.
-            </p>
-          </div>
-          <div>
-            <h2>Get in touch</h2>
-            <p>
-              You can find me on
-              <a href="https://github.com/deepbikram">GitHub as @deepbikram</a>.</p>
-            <p id="sections-title">
-              My CET138 coursework covers
-              <a href="report.html">full stack development</a>,
-              <a href="html.html">HTML</a>,
-              <a href="css.html">CSS</a>,
-              <a href="bootstrap.html">Bootstrap</a>
-              and
-              <a href="javascript.html">JavaScript</a>.
-            </p>
-          </div>
+            <div class="info">
+              <h3>Field Notes</h3>
+              <p>CSS Grid · Bootstrap</p>
+              <a href="fieldnotes.html" aria-label="View Field Notes">View project ↗</a>
+            </div>
+          </article>
+          <article>
+            <div class="preview" aria-hidden="true">
+              <div class="paper">
+                <strong>My tasks</strong>
+                <div><i>✓</i><s>Draw the hills</s></div>
+                <div><i>✓</i><s>Add captions</s></div>
+                <div><i></i>Finish the gallery</div>
+              </div>
+            </div>
+            <div class="info">
+              <h3>Task list</h3>
+              <p>JavaScript · localStorage</p>
+              <a href="javascript.html#todo-title" aria-label="View task list">View project ↗</a>
+            </div>
+          </article>
+          <article>
+            <div class="preview" aria-hidden="true">
+              <div class="flow">
+                <div><span>Browser</span>→<span>Server</span>→<span>Database</span></div>
+                <code>PATCH /tasks/7<br>{ "done": true }<br><em>200 OK</em></code>
+              </div>
+            </div>
+            <div class="info">
+              <h3>Task sync simulation</h3>
+              <p>HTTP · Permissions</p>
+              <a href="report.html#journey" aria-label="View task sync simulation">View project ↗</a>
+            </div>
+          </article>
         </div>
       </section>
-
-    </main>
-
-    <footer class="site-foot">
-      <div class="wrap">
-        <p>
-          Built by
-          <strong>Deep Bikram Thapa Chhetri</strong>
-          · CET138 Full Stack Development ePortfolio
-        </p>
-        <div class="foot-links">
-          <a href="fieldnotes.html">Field Notes</a>
-
-          <a href="https://github.com/deepbikram">GitHub</a>
-          <a href="report.html">Full stack</a>
-          <a href="html.html">HTML</a>
-          <a href="css.html">CSS</a>
-          <a href="bootstrap.html">Bootstrap</a>
-          <a href="javascript.html">JavaScript</a>
-        </div>
+      <div class="columns lower">
+        <section id="about">
+          <h2>About</h2>
+          <p>I’m Deep Bikram Thapa Chhetri, a University of Sunderland student in Butwal. I used three drawings of Nepal’s hills to learn how to build a responsive gallery.</p>
+        </section>
+        <section>
+          <h2>How I built Field Notes</h2>
+          <nav class="versions" aria-label="Field Notes versions">
+            <a href="structure.html">HTML <span>Images and captions</span></a>
+            <a href="layout.html">CSS <span>Responsive grid</span></a>
+            <a href="interaction.html">JavaScript <span>Saved favourites</span></a>
+            <a href="fieldnotes.html">Bootstrap <span>Image viewer</span></a>
+          </nav>
+        </section>
+        <section id="contact">
+          <h2>Contact</h2>
+          <p>Have feedback on my projects?</p>
+          <a class="button primary" href="https://github.com/deepbikram">Find me on GitHub ↗</a>
+          <a href="https://github.com/deepbikram/cet138-field-notes">View source code ↗</a>
+        </section>
       </div>
+    </main>
+    <footer>
+      <span>Deep Bikram · CET138</span>
+      <a href="#home">Back to top ↑</a>
     </footer>
   </body>
 </html>
