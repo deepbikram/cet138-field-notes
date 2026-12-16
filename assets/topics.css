@@ -1,23 +1,23 @@
 /* Keep the working examples close to the text that explains them. */
 .topic > section {
-  padding-block: clamp(2rem, 4vw, 3.4rem);
+  padding-block: 2rem;
 }
 .topic .opening {
-  padding-block: clamp(2rem, 5vw, 4.5rem);
+  padding-block: 2.5rem;
 }
 .opening h1 {
-  font-size: clamp(2.7rem, 6vw, 5rem);
+  font-size: 2rem;
   line-height: 1.05;
-  margin-bottom: 1.4rem;
+  margin-bottom: 1rem;
 }
 .opening .split {
   align-items: center;
-  gap: clamp(2rem, 6vw, 5rem);
+  gap: 2rem;
 }
 .opening .split > div:first-child > p,
 .opening > .wrap > p {
   max-width: 64ch;
-  font-size: 1.13rem;
+  font-size: 1rem;
   margin-top: 1rem;
 }
 .topic .wrap > p:not(.byline) {
@@ -51,9 +51,9 @@
 }
 .topic .demo-title,
 .topic .code-bar {
-  font:
-    italic 1rem Georgia,
-    serif;
+  font-weight: 500;
+  font-size: 1rem;
+  line-height: 1.5;
   letter-spacing: normal;
   text-transform: none;
   color: var(--accent);
@@ -91,7 +91,7 @@
 }
 .study h2 {
   margin-block: 0.75rem 0.25rem;
-  font-size: 1.65rem;
+  font-size: 1.25rem;
 }
 .study p,
 .sketch-row figcaption {
@@ -117,9 +117,9 @@
   aspect-ratio: 300/220;
   padding: 2rem;
   background: var(--code-bg);
-  font:
-    italic 1.2rem/1.5 Georgia,
-    serif;
+  font-weight: 500;
+  font-size: 1rem;
+  line-height: 1.5;
 }
 .sketch-row {
   margin-block: 1rem;
@@ -128,9 +128,9 @@
   margin-bottom: 0;
 }
 .sketch-row figcaption {
-  font:
-    italic 1.15rem Georgia,
-    serif;
+  font-weight: 500;
+  font-size: 1rem;
+  line-height: 1.5;
   margin-top: 0.5rem;
 }
 .stored p {
@@ -145,9 +145,9 @@
   overflow-wrap: anywhere;
 }
 .report-notes .opening .byline {
-  font:
-    italic 1rem Georgia,
-    serif;
+  font-weight: 500;
+  font-size: 1rem;
+  line-height: 1.5;
   color: var(--muted);
 }
 .contents {
@@ -188,7 +188,7 @@
     font-size: 1rem;
   }
   .topic .opening .split {
-    gap: 1.4rem;
+    gap: 1rem;
   }
 }
 
@@ -276,7 +276,7 @@
   flex: none;
   width: 44px;
   height: 44px;
-  font-size: 1.4rem;
+  font-size: 1rem;
   color: var(--danger);
 }
 .topic .range-row input {
