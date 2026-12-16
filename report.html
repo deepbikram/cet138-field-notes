@@ -20,6 +20,7 @@
     <link rel="stylesheet" href="assets/styles.css">
     <link rel="stylesheet" href="assets/topics.css">
     <script src="assets/main.js" defer></script>
+    <script src="assets/shared-task.js" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -85,15 +86,22 @@
       <section id="journey">
         <div class="wrap prose">
           <h2>What happens when I tick a task?</h2>
-          <p>Add “Finish the gallery” and tick the box. JavaScript marks the task as complete. The browser draws a line through it and tries to store the list locally. Reload the same page to see whether the browser kept your changes.</p>
-          <p>The list lives in this browser. Local files can have different storage rules across browsers. If storage is blocked, changes last only for this visit.</p>
+          <p>On the <a href="javascript.html#todo-form">task list</a>, ticking “Finish the gallery” changes <code>done</code> to <code>true</code>. JavaScript saves the list in this browser when storage is available. My phone has its own storage, so it cannot see the change.</p>
           <h2>How would I share it?</h2>
-          <p>A shared version would have three parts. Open each step to follow one change.</p>
+          <p>This simulation runs in the browser and leaves your checklist untouched. Try completing the same task as its owner and as a visitor.</p>
+          <div class="sync-example">
+            <strong>Finish the gallery</strong>
+            <div class="sync-actions">
+              <button type="button" data-role="owner">Complete as owner</button>
+              <button type="button" data-role="visitor">Complete as visitor</button>
+            </div>
+            <div role="status" aria-atomic="true" id="sync-result">Each test starts with an incomplete task.</div>
+          </div>
           <details open><summary>1. Browser</summary><p>HTML provides the checkbox, CSS shows the completed state and JavaScript sends the task ID and its new status to a server.</p></details>
           <details><summary>2. Server</summary><p>The server checks who is signed in and whether that person can edit this task. If the check fails, it rejects the change. The browser should explain why and restore the previous state.</p></details>
           <details><summary>3. Database</summary><p>The database stores the change against the task ID. A task ID distinguishes two tasks with the same title. After the save succeeds, the server confirms it to the browser.</p></details>
           <h2>Back on my phone</h2>
-          <p>When I sign in on my phone, the server can retrieve my tasks and return the updated list. The same idea could keep my <a href="interaction.html">favourite sketches</a> in sync. This portfolio demonstrates local saving. The shared version is a design example.</p>
+          <p>On sign-in from my phone, the server would return the last saved status. The same idea could keep my <a href="interaction.html">favourite sketches</a> in sync.</p>
         </div>
       </section>
       <div class="wrap next-prev">

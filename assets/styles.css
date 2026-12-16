@@ -2357,14 +2357,24 @@ main h2 {
 
 #guide {padding-block:2rem}
 #guide h2 {margin-bottom:1rem}
-.topic-row {display:grid;grid-template-columns:1fr 3fr auto;align-items:center;gap:1rem;padding:1.2rem 0;border-top:1px solid var(--line)}
-.topic-row a:first-child {font: 1.35rem Georgia,serif}
-.topic-row span {color:var(--text-dim)}
-.topic-row a:last-child {font-size:.9rem}
+.topic-row {display:grid; grid-template-columns:1fr auto; align-items:center; gap:1rem; padding:1.2rem 0; border-top:1px solid var(--line)}
+.topic-row .demo-link {display:grid; grid-template-columns:1fr 3fr; align-items:center; gap:1rem; font:1.35rem Georgia,serif}
+.demo-link span {font:1rem/1.5 system-ui,sans-serif; color:var(--text-dim)}
+.topic-row a[href$=".pdf"] {font-size:.9rem}
 @media (max-width:600px) {
- .topic-row {grid-template-columns:1fr auto;gap:.4rem}
- .topic-row span {grid-column:1 / -1;grid-row:2}
+  .topic-row .demo-link {grid-template-columns:1fr;gap:.3rem}
 }
 .label-example {white-space:pre-wrap;overflow-wrap:anywhere}
 .report-notes details {padding:1rem 0;border-bottom:1px solid var(--line)}
 .report-notes summary {font-weight:600;cursor:pointer}
+.versions {display: grid}
+.versions a {padding: .65rem 0; border-top: 1px solid var(--line)}
+.sync-example {border-block: 1px solid var(--line); padding-block: 1rem}
+.sync-actions {display: flex; flex-wrap: wrap; gap: .75rem; margin-block: 1rem}
+.sync-actions button {
+  font: inherit; color: var(--accent); background: transparent;
+  border: 1px solid currentColor; border-radius: .5rem;
+  padding: .6rem .9rem; cursor: pointer;
+}
+.sync-actions button:hover {text-decoration: underline}
+#sync-result {white-space: pre-line; overflow-wrap: anywhere}

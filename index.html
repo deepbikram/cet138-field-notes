@@ -87,8 +87,8 @@
             CSS and JavaScript.
           </p>
           <div class="intro-links">
-            <a href="#projects">See my work ↓</a>
-            <a href="#guide">Explore the five topics ↓</a>
+            <a href="#projects">Compare gallery versions ↓</a>
+            <a href="#guide">Try the five demos ↓</a>
             <a href="#about">About me</a>
             <a href="https://github.com/deepbikram">GitHub ↗</a>
           </div>
@@ -102,13 +102,23 @@
         </div>
       </section>
       <section class="wrap" id="guide">
-<h2>Five topics, five examples</h2>
-<div class="topic-row"><a href="report.html">Full stack</a><span>Compare a local task with a shared one.</span><a href="../01-Full-Stack-Development.pdf" aria-label="Full stack report">PDF ↗</a></div>
-<div class="topic-row"><a href="html.html#form-title">HTML</a><span>Try the form with an empty email field.</span><a href="../02-HTML.pdf" aria-label="HTML report">PDF ↗</a></div>
-<div class="topic-row"><a href="css.html">CSS</a><span>Change the padding inside a box.</span><a href="../03-CSS.pdf" aria-label="CSS report">PDF ↗</a></div>
-<div class="topic-row"><a href="bootstrap.html">Bootstrap</a><span>Resize the gallery and open a dialog.</span><a href="../04-Bootstrap-Framework.pdf" aria-label="Bootstrap report">PDF ↗</a></div>
-<div class="topic-row"><a href="javascript.html">JavaScript</a><span>Add a task and tick it off.</span><a href="../05-JavaScript.pdf" aria-label="JavaScript report">PDF ↗</a></div>
-</section>
+          <h2>Five topics, five demos</h2>
+          <div class="topic-row">
+            <a class="demo-link" href="report.html#journey">Full stack<span>Compare an accepted update with a rejected one ↗</span></a>
+          </div>
+          <div class="topic-row">
+            <a class="demo-link" href="html.html#form-demo">HTML<span>Submit the form with an empty email field ↗</span></a>
+          </div>
+          <div class="topic-row">
+            <a class="demo-link" href="css.html#box-padding">CSS<span>Move the padding slider and check the content width ↗</span></a>
+          </div>
+          <div class="topic-row">
+            <a class="demo-link" href="bootstrap.html#open-modal">Bootstrap<span>Open the modal and press Escape ↗</span></a>
+          </div>
+          <div class="topic-row">
+            <a class="demo-link" href="javascript.html#todo-form">JavaScript<span>Add a task, tick it and inspect the saved values ↗</span></a>
+          </div>
+      </section>
       <section id="projects" aria-labelledby="field-title">
         <div class="wrap">
           <div class="feature">
@@ -132,16 +142,13 @@
             <div>
               <p class="place">Featured project</p>
               <h2 id="field-title">Field Notes</h2>
-              <p>
-                I kept the same three illustrations through four versions of this sketchbook. Start
-                with the
-                <a href="structure.html">plain HTML version</a>
-                , then follow the numbered links to see where the layout, saved favourites and image
-                viewer came in.
-              </p>
-              <p>
-                In version three, save Blue hour and watch the count change. In version four, open the picture in a larger view.</p>
-              <a class="feature-link" href="fieldnotes.html">Open Field Notes ↗</a>
+              <p>Compare the same three sketches at each stage of the build.</p>
+              <nav class="versions" aria-label="Field Notes versions">
+                <a href="structure.html">1. HTML · Read the captions</a>
+                <a href="layout.html">2. CSS · Resize the grid</a>
+                <a href="interaction.html">3. JavaScript · Save a favourite</a>
+                <a href="fieldnotes.html">4. Bootstrap · Open the viewer</a>
+              </nav>
             </div>
           </div>
           </div>
